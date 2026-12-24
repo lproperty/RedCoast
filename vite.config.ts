@@ -53,8 +53,6 @@ export default defineConfig(({ mode }) => {
       __BUILD_DATE__: JSON.stringify(new Date().toISOString().slice(0, 10)),
     },
     plugins: [devRelay(env)],
-    server: { host: true },
-    preview: { host: true },
     build: {
       target: 'es2022',
       sourcemap: true,
