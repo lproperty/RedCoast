@@ -139,8 +139,9 @@ The app icons use a white background with a small red pixel-art fighter. Edit `p
 the square background is opaque so each device can apply its own corner shape. When changing the icons,
 bump the `v=` value in `index.html` and `public/manifest.webmanifest` so browsers request the new assets.
 
-Open `http://localhost:5173/#src=sim` for simulated traffic. `npm run dev` also listens on your LAN, so you
-can open it on your phone at the "Network" address Vite prints.
+Open `http://localhost:5173/#src=sim` for simulated traffic. The dev server only answers on this computer.
+To open it on your phone, run `npm run dev -- --host` and use the "Network" address Vite prints; do that only on
+a network you trust.
 
 ```
 src/
